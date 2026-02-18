@@ -17,7 +17,7 @@ let settings = {
     countWordFrequency: true,
     enableLiveTooltip: false,
     enableTextFieldCounter: false,
-    preferredReadabilityIndex: 'flesch'
+    readabilityLanguage: 'en'
 };
 
 // Load settings on startup
@@ -106,6 +106,12 @@ async function analyzeAndShowOverlay(tabId, text) {
         readability: chrome.i18n.getMessage('statReadability') || 'Readability',
         statReadabilityDesc: chrome.i18n.getMessage('statReadabilityDesc'),
 
+        readabilityClearness: chrome.i18n.getMessage('readabilityClearness') || 'Clearness',
+
+        // Formula and Description per language
+        formulaName: chrome.i18n.getMessage('formula_' + (settings.readabilityLanguage || 'en')),
+        formulaDesc: chrome.i18n.getMessage('desc_' + (settings.readabilityLanguage || 'en')),
+
         wordFrequency: chrome.i18n.getMessage('statWordFrequency') || 'Top words',
         statWordFrequencyDesc: chrome.i18n.getMessage('statWordFrequencyDesc'),
 
@@ -168,57 +174,82 @@ function analyzeTextInline(text, config) {
     if (config.countReadability) {
         let totalSyllables = 0;
         let complexWords = 0;
+        let longWords = 0; // > 6 characters (for LIX)
+        let totalLetters = 0; // (for Gulpease)
+
         words.forEach(word => {
-            const clean = word.toLowerCase().replace(/[^\w\u00C0-\u024F]/g, '');
-            if (clean.length <= 3) { totalSyllables += 1; return; }
-            const vowelGroups = clean.match(/[aeiouyàáâãäåèéêëìíîïòóôõöùúûüýÿąęó]+/gi) || [];
-            let count = vowelGroups.length;
-            if (clean.endsWith('e') && !clean.endsWith('le')) count--;
-            if (count < 1) count = 1;
-            totalSyllables += count;
-            if (count >= 3) complexWords++;
+            const clean = word.toLowerCase().replace(/[^\w\u00C0-\u024F\u0400-\u04FF]/g, '');
+            if (clean.length === 0) return;
+
+            totalLetters += clean.length;
+            if (clean.length > 6) longWords++;
+
+            // Syllable counting (simplified heuristic)
+            if (clean.length <= 3) {
+                totalSyllables += 1;
+            } else {
+                const vowelGroups = clean.match(/[aeiouyàáâãäåèéêëìíîïòóôõöùúûüýÿąęóёуеыаоэяию]+/gi) || [];
+                let count = vowelGroups.length;
+                if (clean.endsWith('e') && !clean.endsWith('le')) count--;
+                if (count < 1) count = 1;
+                totalSyllables += count;
+                if (count >= 3) complexWords++;
+            }
         });
 
         const avgWordsPerSentence = wordCount / sentenceCount;
         const avgSyllablesPerWord = totalSyllables / (wordCount || 1);
+        const lang = config.readabilityLanguage || 'en';
 
-        let score = 0;
+        let rawScore = 0;
+        let clearness = 0;
         let rating = 'medium';
-        const indexType = config.preferredReadabilityIndex || 'flesch';
-        let outputLabel = '';
+        let label = '';
 
-        if (indexType === 'kincaid') {
-            const fk = (0.39 * avgWordsPerSentence) + (11.8 * avgSyllablesPerWord) - 15.59;
-            score = Math.max(0, fk).toFixed(1);
-            if (score <= 6) rating = 'easy'; else if (score <= 12) rating = 'medium'; else rating = 'hard';
-            outputLabel = `Grade ${score}`;
-        } else if (indexType === 'fog') {
-            const fog = 0.4 * (avgWordsPerSentence + 100 * (complexWords / (wordCount || 1)));
-            score = Math.max(0, fog).toFixed(1);
-            if (score <= 8) rating = 'easy'; else if (score <= 12) rating = 'medium'; else rating = 'hard';
-            outputLabel = `Fog ${score}`;
-        } else if (indexType === 'smog') {
-            const smog = 1.043 * Math.sqrt(complexWords * (30 / (sentenceCount || 1))) + 3.1291;
-            score = Math.max(0, smog).toFixed(1);
-            if (score <= 8) rating = 'easy'; else if (score <= 12) rating = 'medium'; else rating = 'hard';
-            outputLabel = `SMOG ${score}`;
-        } else if (indexType === 'coleman') {
-            const letters = text.replace(/[^a-zA-Z]/g, '').length;
-            const L = (letters / (wordCount || 1)) * 100;
-            const S = (sentenceCount / (wordCount || 1)) * 100;
-            const coleman = 0.0588 * L - 0.296 * S - 15.8;
-            score = Math.max(0, coleman).toFixed(1);
-            if (score <= 6) rating = 'easy'; else if (score <= 12) rating = 'medium'; else rating = 'hard';
-            outputLabel = `CLI ${score}`;
+        if (lang === 'pl') {
+            // FOG Polish: 0.4 * ( (W/S) + 100 * (C/W) )
+            rawScore = 0.4 * (avgWordsPerSentence + 100 * (complexWords / (wordCount || 1)));
+            clearness = Math.max(0, Math.min(100, 100 - (rawScore * 5))); // 10 years -> 50%
+            label = `FOG ${rawScore.toFixed(1)}`;
+        } else if (lang === 'de') {
+            // Amstad: 180 - (W/S) - 58.5 * (Sy/W)
+            rawScore = 180 - avgWordsPerSentence - (58.5 * avgSyllablesPerWord);
+            clearness = Math.max(0, Math.min(100, rawScore));
+            label = `${Math.round(rawScore)}`;
+        } else if (lang === 'es') {
+            // Flesch-Szigriszt: 206.835 - 62.3 * (Sy/W) - (W/S)
+            rawScore = 206.835 - (62.3 * avgSyllablesPerWord) - avgWordsPerSentence;
+            clearness = Math.max(0, Math.min(100, rawScore));
+            label = `${Math.round(rawScore)}`;
+        } else if (lang === 'fr' || lang === 'pt') {
+            // LIX: (W/S) + (LongWords * 100 / W)
+            rawScore = avgWordsPerSentence + (longWords * 100 / (wordCount || 1));
+            clearness = Math.max(0, Math.min(100, 100 - ((rawScore - 20) * 2))); // 20 -> 100%, 60 -> 20%
+            label = `LIX ${Math.round(rawScore)}`;
+        } else if (lang === 'it') {
+            // Gulpease: 89 + (300*S - 10*L)/W
+            rawScore = 89 + (300 * sentenceCount - 10 * totalLetters) / (wordCount || 1);
+            clearness = Math.max(0, Math.min(100, rawScore));
+            label = `${Math.round(rawScore)}`;
+        } else if (lang === 'ru') {
+            // Flesch-RU: 206.835 - 1.3*(W/S) - 60.1*(Sy/W)
+            rawScore = 206.835 - (1.3 * avgWordsPerSentence) - (60.1 * avgSyllablesPerWord);
+            clearness = Math.max(0, Math.min(100, rawScore));
+            label = `${Math.round(rawScore)}`;
         } else {
-            const flesch = 206.835 - (1.015 * avgWordsPerSentence) - (84.6 * avgSyllablesPerWord);
-            score = Math.round(Math.max(0, Math.min(100, flesch)));
-            if (score >= 70) rating = 'easy'; else if (score >= 40) rating = 'medium'; else rating = 'hard';
-            outputLabel = `FRE ${score}`;
+            // English: Flesch-Kincaid Grade Level
+            rawScore = (0.39 * avgWordsPerSentence) + (11.8 * avgSyllablesPerWord) - 15.59;
+            clearness = Math.max(0, Math.min(100, 100 - (rawScore * 7))); // Grade 7 -> ~50%
+            label = `Grade ${Math.max(0, rawScore).toFixed(1)}`;
         }
 
+        if (clearness >= 70) rating = 'easy';
+        else if (clearness >= 40) rating = 'medium';
+        else rating = 'hard';
+
         const icon = rating === 'easy' ? '✅' : (rating === 'medium' ? '⚠️' : '🔴');
-        stats.readability = `${icon} ${outputLabel}`;
+        stats.readability = `${icon} ${label} | ${Math.ceil(clearness)}%`;
+        stats.readabilityRating = rating; // For tooltip color if needed
     }
 
     if (config.countWordFrequency) {
@@ -238,6 +269,9 @@ function analyzeTextInline(text, config) {
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     if (request.action === 'getSettings') {
         sendResponse(settings);
+    } else if (request.action === 'getStats') {
+        const stats = analyzeTextInline(request.text, settings);
+        sendResponse(stats);
     } else if (request.action === 'updateSettings') {
         settings = request.settings;
         chrome.storage.sync.set(settings);

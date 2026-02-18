@@ -21,7 +21,7 @@ const defaultSettings = {
     countReadability: true,
     countWordFrequency: true,
 
-    preferredReadabilityIndex: 'flesch'
+    readabilityLanguage: 'en'
 };
 
 let saveTimeout = null;
@@ -80,7 +80,7 @@ async function loadSettings() {
         document.getElementById('countReadability').checked = settings.countReadability;
         document.getElementById('countWordFrequency').checked = settings.countWordFrequency;
 
-        document.getElementById('preferredReadabilityIndex').value = settings.preferredReadabilityIndex || 'flesch';
+        document.getElementById('readabilityLanguage').value = settings.readabilityLanguage || 'en';
 
         applyTheme(settings.themeMode || 'auto');
     });
@@ -109,7 +109,7 @@ function saveSettings() {
         countReadability: document.getElementById('countReadability').checked,
         countWordFrequency: document.getElementById('countWordFrequency').checked,
 
-        preferredReadabilityIndex: document.getElementById('preferredReadabilityIndex').value
+        readabilityLanguage: document.getElementById('readabilityLanguage').value
     };
 
     applyTheme(settings.themeMode);

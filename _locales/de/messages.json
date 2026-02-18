@@ -172,5 +172,59 @@
     },
     "settingsError": {
         "message": "✗ Fehler"
+    },
+    "readabilityLanguage": {
+        "message": "Analysesprache"
+    },
+    "readabilityClearness": {
+        "message": "Klarheit"
+    },
+    "formula_en": {
+        "message": "Flesch-Kincaid-Klasse"
+    },
+    "formula_pl": {
+        "message": "Polnischer FOG-Index"
+    },
+    "formula_de": {
+        "message": "Amstad-Index"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "LIX-Index"
+    },
+    "formula_pt": {
+        "message": "LIX-Index"
+    },
+    "formula_it": {
+        "message": "Gulpease-Index"
+    },
+    "formula_ru": {
+        "message": "Russisches FRE"
+    },
+    "desc_en": {
+        "message": "Prüft, ob Sätze lang sind und 'komplexe' Wörter verwendet werden. Höhere Klasse = schwierigerer Text."
+    },
+    "desc_pl": {
+        "message": "Zählt die durchschnittliche Satzlänge und 'schwierige' Wörter (3+ Silben). Mehr 'Nebel' = schwierigerer Text."
+    },
+    "desc_de": {
+        "message": "Ähnlich wie Flesch, aber für lange deutsche Wörter optimiert. Er weiß, dass deutsche Wörter länger sind, also bestraft er sie nicht so streng."
+    },
+    "desc_es": {
+        "message": "Schaut auf die Anzahl der Silben pro 100 Wörter. Spanisch hat von Natur aus viele Silben, daher ist dieser Index flexibler."
+    },
+    "desc_fr": {
+        "message": "Nutzt die Wortlänge in Buchstaben (Wörter > 6 Buchstaben). Sehr zuverlässig für Französisch."
+    },
+    "desc_pt": {
+        "message": "Nutzt die Wortlänge in Buchstaben (Wörter > 6 Buchstaben). Sehr zuverlässig für Portugiesisch."
+    },
+    "desc_it": {
+        "message": "Zamiast sylab liczy litery i zdania. Stworzony specjalnie dla włoskiej gramatyki."
+    },
+    "desc_ru": {
+        "message": "Zählt die durchschnittliche Silbenzahl. Berücksichtigt, dass russische Wörter von Natur aus länger sind."
     }
 }

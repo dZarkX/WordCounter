@@ -172,5 +172,59 @@
     },
     "settingsError": {
         "message": "✗ Erreur"
+    },
+    "readabilityLanguage": {
+        "message": "Langue d'analyse"
+    },
+    "readabilityClearness": {
+        "message": "Clarté"
+    },
+    "formula_en": {
+        "message": "Niveau Flesch-Kincaid"
+    },
+    "formula_pl": {
+        "message": "Indice FOG (Polonais)"
+    },
+    "formula_de": {
+        "message": "Indice Amstad"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "Indice LIX"
+    },
+    "formula_pt": {
+        "message": "Indice LIX"
+    },
+    "formula_it": {
+        "message": "Indice Gulpease"
+    },
+    "formula_ru": {
+        "message": "FRE Russe"
+    },
+    "desc_en": {
+        "message": "Vérifie si les phrases sont longues et si vous utilisez des mots 'complexes'. Niveau élevé = texte plus difficile."
+    },
+    "desc_pl": {
+        "message": "Compte la longueur moyenne des phrases et les mots difficiles (3+ syllabes). Plus de 'brouillard' = texte difficile."
+    },
+    "desc_de": {
+        "message": "Similaire à Flesch mais optimisé pour les mots longs allemands. Plus le score est élevé, plus le texte est facile."
+    },
+    "desc_es": {
+        "message": "Regarde le nombre de syllabes pour 100 mots. L'espagnol a naturellement beaucoup de syllabes, cet indice est donc plus flexible."
+    },
+    "desc_fr": {
+        "message": "Utilise la longueur des mots en lettres (mots > 6 lettres). C'est très simple et très fiable pour le français."
+    },
+    "desc_pt": {
+        "message": "Utilise la longueur des mots en lettres (mots > 6 lettres). Très fiable pour le portugais."
+    },
+    "desc_it": {
+        "message": "Invece delle sillabe, conta lettere e frasi. Creato appositamente per la grammatica italiana."
+    },
+    "desc_ru": {
+        "message": "Compte le nombre moyen de syllabes. Tient compte du fait que le russe a des mots naturellement longs."
     }
 }

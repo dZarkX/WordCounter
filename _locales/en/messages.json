@@ -138,6 +138,60 @@
     "preferredReadabilityIndex": {
         "message": "Readability Formula"
     },
+    "readabilityLanguage": {
+        "message": "Analysis Language"
+    },
+    "readabilityClearness": {
+        "message": "Clearness"
+    },
+    "formula_en": {
+        "message": "Flesch-Kincaid Grade"
+    },
+    "formula_pl": {
+        "message": "Polish FOG Index"
+    },
+    "formula_de": {
+        "message": "Amstad Index"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "LIX Index"
+    },
+    "formula_pt": {
+        "message": "LIX Index"
+    },
+    "formula_it": {
+        "message": "Gulpease Index"
+    },
+    "formula_ru": {
+        "message": "Russian FRE"
+    },
+    "desc_en": {
+        "message": "Checks if sentences are long and use 'smart' words. Higher grade = harder text."
+    },
+    "desc_pl": {
+        "message": "Counts average sentence length and 'hard' words (3+ syllables). More 'fog' = harder text."
+    },
+    "desc_de": {
+        "message": "Similar to Flesch but optimized for long German words. Higher score = easier text."
+    },
+    "desc_es": {
+        "message": "Looks at the number of syllables per 100 words. Spanish has naturally long words, so this index is more flexible."
+    },
+    "desc_fr": {
+        "message": "Uses word length in letters (words > 6 letters). Very reliable for French."
+    },
+    "desc_pt": {
+        "message": "Uses word length in letters (words > 6 letters). Very reliable for Portuguese."
+    },
+    "desc_it": {
+        "message": "Counts letters and sentences (not syllables). Great for Italian grammar."
+    },
+    "desc_ru": {
+        "message": "Counts average syllables. Accounts for naturally longer words in Russian."
+    },
     "statWordsDesc": {
         "message": "How many words are in your selection."
     },

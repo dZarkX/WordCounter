@@ -56,6 +56,60 @@
     "preferredReadabilityIndex": {
         "message": "Wzór czytelności"
     },
+    "readabilityLanguage": {
+        "message": "Język analizy"
+    },
+    "readabilityClearness": {
+        "message": "Przejrzystość"
+    },
+    "formula_en": {
+        "message": "Klasa Flesch-Kincaid"
+    },
+    "formula_pl": {
+        "message": "Indeks FOG (Polski)"
+    },
+    "formula_de": {
+        "message": "Indeks Amstada"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "Indeks LIX"
+    },
+    "formula_pt": {
+        "message": "Indeks LIX"
+    },
+    "formula_it": {
+        "message": "Indeks Gulpease"
+    },
+    "formula_ru": {
+        "message": "Rosyjski FRE"
+    },
+    "desc_en": {
+        "message": "Sprawdza, czy zdania są długie i czy używasz „mądrych” słów. Im wyższa klasa, tym trudniejszy tekst."
+    },
+    "desc_pl": {
+        "message": "Liczy średnią długość zdań i słowa trudne (3+ sylaby). Jeśli „mgła” (Fog) gęstnieje, tekst trudniej zrozumieć."
+    },
+    "desc_de": {
+        "message": "Zoptymalizowany pod długie niemieckie słowa. Wyższy wynik = łatwiejszy tekst."
+    },
+    "desc_es": {
+        "message": "Patrzy na liczbę sylab na 100 słów. Hiszpański ma wiele sylab w zwykłych słowach, więc ten indeks jest bardziej „wybaczający”."
+    },
+    "desc_fr": {
+        "message": "Liczy długość słów w literach (słowa powyżej 6 liter). Bardzo stabilny dla francuskiego."
+    },
+    "desc_pt": {
+        "message": "Liczy długość słów w literach (słowa powyżej 6 liter). Bardzo stabilny dla portugalskiego."
+    },
+    "desc_it": {
+        "message": "Zamiast sylab liczy litery i zdania. Stworzony specjalnie dla włoskiej gramatyki."
+    },
+    "desc_ru": {
+        "message": "Liczy średnią liczbę sylab. Uwzględnia to, że rosyjskie słowa są naturalnie dłuższe."
+    },
     "statWordsDesc": {
         "message": "Ile słów znajduje się w zaznaczonym tekście."
     },

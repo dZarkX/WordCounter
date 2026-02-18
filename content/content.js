@@ -168,11 +168,28 @@ function showOverlay(stats, currentSettings, labels) {
     if (settings.countSpeakingTime) addStat(labels.speakingTime, stats.speakingTime, 'statSpeakingTime');
 
     if (settings.countReadability) {
-        // Use label for the specific index if available, or generic 'Readability'
-        const indexKey = 'stat' + (stats.readabilityIndex ? stats.readabilityIndex.charAt(0).toUpperCase() + stats.readabilityIndex.slice(1) : 'Flesch');
-        addStat(labels.readability, stats.readability, 'statReadability');
-        // Note: We use 'statReadability' generic tooltip or we could use specific ones
-        // Actually stats.readability contains the label text (e.g. "FRE 60").
+        const readabilityLabel = labels.formulaName || labels.readability;
+        const readabilityValue = stats.readability;
+
+        const item = document.createElement('div');
+        item.className = 'wordcounter-stat';
+
+        // Use language-specific ELI5 description for tooltip
+        if (labels.formulaDesc) {
+            item.setAttribute('data-tooltip', labels.formulaDesc);
+        }
+
+        const labelEl = document.createElement('div');
+        labelEl.className = 'wordcounter-label';
+        labelEl.textContent = readabilityLabel;
+
+        const valueEl = document.createElement('div');
+        valueEl.className = 'wordcounter-value';
+        valueEl.textContent = readabilityValue;
+
+        item.appendChild(labelEl);
+        item.appendChild(valueEl);
+        grid.appendChild(item);
     }
 
     if (settings.countLongestWord) addStat(labels.longestWord, stats.longestWord, 'statLongestWord', true);

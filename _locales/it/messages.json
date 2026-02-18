@@ -172,5 +172,59 @@
     },
     "settingsError": {
         "message": "✗ Errore"
+    },
+    "readabilityLanguage": {
+        "message": "Lingua di analisi"
+    },
+    "readabilityClearness": {
+        "message": "Chiarezza"
+    },
+    "formula_en": {
+        "message": "Grado Flesch-Kincaid"
+    },
+    "formula_pl": {
+        "message": "Indice FOG (Polacco)"
+    },
+    "formula_de": {
+        "message": "Indice Amstad"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "Indice LIX"
+    },
+    "formula_pt": {
+        "message": "Indice LIX"
+    },
+    "formula_it": {
+        "message": "Indice Gulpease"
+    },
+    "formula_ru": {
+        "message": "FRE Russo"
+    },
+    "desc_en": {
+        "message": "Controlla se le frasi sono lunghe e se usi parole 'difficili'. Grado più alto = testo più difficile."
+    },
+    "desc_pl": {
+        "message": "Conta la lunghezza media delle frasi e le parole difficili (3+ sillabe). Più 'nebbia' = testo più difficile."
+    },
+    "desc_de": {
+        "message": "Simile a Flesch ma ottimizzato per le lunghe parole tedesche. Non penalizza le parole lunghe se la frase è semplice."
+    },
+    "desc_es": {
+        "message": "Guarda il numero di sillabe ogni 100 parole. Lo spagnolo ha molte sillabe, quindi questo indice è più flessibile."
+    },
+    "desc_fr": {
+        "message": "Utilizza la lunghezza delle parole in lettere (parole > 6 lettere). Molto affidabile per il francese."
+    },
+    "desc_pt": {
+        "message": "Utilizza la lunghezza delle parole in lettere (parole > 6 lettere). Molto affidabile per il portoghese."
+    },
+    "desc_it": {
+        "message": "Invece delle sillabe, conta lettere e frasi. Creato appositamente per la grammatica italiana."
+    },
+    "desc_ru": {
+        "message": "Conta il numero medio di sillabe. Tiene conto del fatto che il russo ha parole naturalmente lunghe."
     }
 }

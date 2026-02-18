@@ -172,5 +172,59 @@
     },
     "settingsError": {
         "message": "✗ Error"
+    },
+    "readabilityLanguage": {
+        "message": "Idioma de análisis"
+    },
+    "readabilityClearness": {
+        "message": "Claridad"
+    },
+    "formula_en": {
+        "message": "Grado Flesch-Kincaid"
+    },
+    "formula_pl": {
+        "message": "Índice FOG (Polaco)"
+    },
+    "formula_de": {
+        "message": "Índice Amstad"
+    },
+    "formula_es": {
+        "message": "Flesch-Szigriszt"
+    },
+    "formula_fr": {
+        "message": "Índice LIX"
+    },
+    "formula_pt": {
+        "message": "Índice LIX"
+    },
+    "formula_it": {
+        "message": "Índice Gulpease"
+    },
+    "formula_ru": {
+        "message": "FRE Ruso"
+    },
+    "desc_en": {
+        "message": "Comprueba si las oraciones son largas y si usas palabras 'complejas'. Mayor grado = texto más difícil."
+    },
+    "desc_pl": {
+        "message": "Cuenta la longitud media de las frases y las palabras difícil (3+ sílabas). Más 'niebla' = texto más difícil."
+    },
+    "desc_de": {
+        "message": "Similar a Flesch pero optimizado para palabras largas alemanas. No castiga palabras largas si la estructura es simple."
+    },
+    "desc_es": {
+        "message": "Mira el número de sílabas por cada 100 palabras. El español es melodioso y tiene muchas sílabas, por lo que este índice es más flexible."
+    },
+    "desc_fr": {
+        "message": "Utiliza la longitud de las palabras en letras (palabras > 6 letras). Muy fiable para el francés."
+    },
+    "desc_pt": {
+        "message": "Utiliza la longitud de las palabras en letras (palabras > 6 letras). Muy fiable para el portugués."
+    },
+    "desc_it": {
+        "message": "Invece delle sillabe, conta lettere e frasi. Creato appositamente per la grammatica italiana."
+    },
+    "desc_ru": {
+        "message": "Cuenta el promedio de sílabas. Tiene en cuenta que el ruso tiene palabras naturalmente largas."
     }
 }
