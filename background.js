@@ -1,5 +1,24 @@
 // Background Service Worker
 
+// Installation/Update Handling: Inject script into existing tabs
+chrome.runtime.onInstalled.addListener(async () => {
+    const tabs = await chrome.tabs.query({ url: ['http://*/*', 'https://*/*'] });
+    for (const tab of tabs) {
+        try {
+            await chrome.scripting.executeScript({
+                target: { tabId: tab.id },
+                files: ['content/content.js']
+            });
+            await chrome.scripting.insertCSS({
+                target: { tabId: tab.id },
+                files: ['content/overlay.css']
+            });
+        } catch (e) {
+            console.log("Could not inject into tab: ", tab.url, e);
+        }
+    }
+});
+
 let settings = {
     shortcutEnabled: true,
     showBadgeCounter: true,

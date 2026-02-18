@@ -53,8 +53,8 @@
     position: relative;
     background: var(--wc-bg, #ffffff);
     color: var(--wc-text, #1a1a1a);
-    width: 400px;
-    max-width: 90vw;
+    width: 450px;
+    max-width: 95vw;
     border-radius: 16px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
     padding: 24px;
@@ -181,10 +181,15 @@
 }
 
 .wordcounter-value {
-    font-size: 16px;
+    font-size: 15px;
+    /* Slightly smaller to fit long strings */
     font-weight: 700;
-    word-break: break-all;
+    word-break: keep-all;
+    /* Prevent ugly breaks in formulas */
     line-height: 1.3;
+    display: flex;
+    align-items: center;
+    gap: 6px;
 }
 
 /* Tracking Tooltip (Follows Selection) */
