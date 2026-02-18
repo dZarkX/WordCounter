@@ -222,9 +222,9 @@
         "message": "Utiliza la longitud de las palabras en letras (palabras > 6 letras). Muy fiable para el portugués."
     },
     "desc_it": {
-        "message": "Invece delle sillabe, conta lettere e frasi. Creato appositamente per la grammatica italiana."
+        "message": "Cuenta letras y oraciones (no sílabas). Diseñado para la gramática italiana."
     },
     "desc_ru": {
-        "message": "Cuenta el promedio de sílabas. Tiene en cuenta que el ruso tiene palabras naturalmente largas."
+        "message": "Cuenta el promedio de sílabas. Considera que las palabras en ruso son naturalmente más largas."
     }
 }

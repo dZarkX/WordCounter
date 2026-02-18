@@ -222,7 +222,7 @@
         "message": "Nutzt die Wortlänge in Buchstaben (Wörter > 6 Buchstaben). Sehr zuverlässig für Portugiesisch."
     },
     "desc_it": {
-        "message": "Zamiast sylab liczy litery i zdania. Stworzony specjalnie dla włoskiej gramatyki."
+        "message": "Zählt Buchstaben und Sätze (nicht Silben). Optimiert für die italienische Grammatik."
     },
     "desc_ru": {
         "message": "Zählt die durchschnittliche Silbenzahl. Berücksichtigt, dass russische Wörter von Natur aus länger sind."

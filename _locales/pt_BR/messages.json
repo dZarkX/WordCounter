@@ -222,7 +222,7 @@
         "message": "É super simples. Em vez de sílabas, conta o comprimento das palavras em letras. Palavras acima de 6 letras são consideradas 'longas'."
     },
     "desc_it": {
-        "message": "Invece delle sillabe, conta lettere e frasi. Creato appositamente per la grammatica italiana."
+        "message": "Conta letras e frases (não sílabas). Feito para a gramática italiana."
     },
     "desc_ru": {
         "message": "Conta o número médio de sílabas. Considera que o russo tem palavras naturalmente longas."
