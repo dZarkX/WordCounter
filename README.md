@@ -15,27 +15,32 @@ Instantly analyze selected text with detailed metrics:
   - Sentence and paragraph count
   - Average word length and longest word
   - **Reading & Speaking Time** estimation
-  - **Advanced Readability Analysis**:
-    - Flesch Reading Ease (default)
-    - Flesch-Kincaid Grade Level
-    - Gunning Fog Index
-    - SMOG Index
-    - Coleman-Liau Index
-  - **Top Word Frequency** analysis
+  - ** Advanced Readability Analysis**:
+  - Automatically selects the most scientifically accurate formula per language:
+    - **English:** Flesch-Kincaid Grade Level
+    - **Polish:** Indeks FOG (Polish adaptation)
+    - **German:** Amstad Index
+    - **Spanish:** Flesch-Szigriszt (Perspicuidad)
+    - **French/Portuguese:** LIX Index
+    - **Italian:** Indeks Gulpease
+    - **Russian:** Oborneva FRE adaptation
+  - **Clearness Score**: Normalized 0-100% percentage for all indices.
+  - **ELI5 Descriptions**: Hover over the score to understand the scientific model.
+- **Top Word Frequency** analysis
 
 - **🎨 Modern UI/UX**:
   - **JetBrains Mono** font for excellent legibility
-  - **Live Tooltip**: Floating word count that follows your selection
-  - **Text Field Counter**: Instant stats for input fields
-  - **Dark/Light Mode** support (automatic detection)
-  - **Interactive Tooltips** explaining every metric
+  - **Tracking**: Floating word count following your selection (syncs with badge).
+  - **Text Field Counter**: Instant stats for input fields.
+  - **Dark/Light Mode** support (automatic detection).
+  - **Expert Tooltips** explaining every metric.
 
 - **🌍 Internationalization**:
   - Full support for English, Polish, German, Spanish, French, Italian, Portuguese, and Russian.
 
 - **🚀 Productivity**:
-  - **One-click Copy**: Export all your selected stats to clipboard
-  - **Keyboard Shortcut**: `Alt+Shift+Z` to trigger instant analysis
+  - **One-click Copy**: Export all your selected stats to clipboard.
+  - **Keyboard Shortcut**: `Ctrl+Shift+Q` (Windows/Linux) or `Cmd+Shift+Q` (Mac) to trigger instant analysis.
   - **Privacy Focused**: All analysis happens locally on your device. Zero data tracking.
 
 ## 📥 Installation
@@ -48,11 +53,11 @@ Instantly analyze selected text with detailed metrics:
 ## 🛠 Usage
 
 1.  **Select text** on any webpage.
-2.  **Right-click** and choose "Count Words", OR use the shortcut `Alt+Shift+Z`.
+2.  **Right-click** and choose "Count Words", OR use the shortcut `Ctrl+Shift+Q`.
 3.  View the overlay with all statistics.
 4.  **Click to Copy** all stats to your clipboard.
-5.  **Hover** over stats to see detailed explanations.
-6.  Customize your experience (including preferred readability formula) in the **Extension Settings**.
+5.  **Hover** over stats to see expert explanations.
+6.  Customize your experience in the **Extension Settings**.
 
 ## 🤝 Support
 
