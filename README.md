@@ -8,52 +8,51 @@
 
 ### 📊 Comprehensive Statistics
 Instantly analyze selected text with detailed metrics:
-- **Basic Counts:** Words, Characters (with/without spaces)
-- **Structure:** Sentences, Paragraphs, Average Word/Sentence Length
-- **Time Estimation:** Reading Time (230 wpm) & Speaking Time (130 wpm)
-- **Analysis:** Flesch Readability Score & Top 5 Most Frequent Words
+## ✨ Features
 
-### 🚀 Smart Tools
-- **Live Tooltip:** Real-time word count floating above your selection (Toggleable)
-- **Input Field Counter:** Character/Word count under any text field while you type
-- **Badge Counter:** Live word count in the extension icon
-- **One-Click Copy:** Copy a formatted summary of your stats to clipboard
+- **📊 Comprehensive Stats**:
+  - Word count, character count (with/without spaces)
+  - Sentence and paragraph count
+  - Average word length and longest word
+  - **Reading & Speaking Time** estimation
+  - **Advanced Readability Analysis**:
+    - Flesch Reading Ease (default)
+    - Flesch-Kincaid Grade Level
+    - Gunning Fog Index
+    - SMOG Index
+    - Coleman-Liau Index
+  - **Top Word Frequency** analysis
 
-### 🎨 Customization
-- **Themes:** Light, Dark, and Auto (System Sync) modes
-- **Configurable:** Toggle any statistic on/off in settings
-- **Shortcuts:** `Ctrl+Shift+Q` (or custom) for instant analysis
-- **Context Menu:** Right-click support
+- **🎨 Modern UI/UX**:
+  - **JetBrains Mono** font for excellent legibility
+  - **Live Tooltip**: Floating word count that follows your selection
+  - **Text Field Counter**: Instant stats for input fields
+  - **Dark/Light Mode** support (automatic detection)
+  - **Interactive Tooltips** explaining every metric
 
-### 🌍 Multilingual
-Fully localized interface for:
-- 🇺🇸 English
-- 🇵🇱 Polish
-- 🇩🇪 German
-- 🇪🇸 Spanish
-- 🇫🇷 French
-- 🇮🇹 Italian
-- 🇵🇹 Portuguese (Brazil)
-- 🇷🇺 Russian
+- **🌍 Internationalization**:
+  - Full support for English, Polish, German, Spanish, French, Italian, Portuguese, and Russian.
+
+- **🚀 Productivity**:
+  - **One-click Copy**: Export all your selected stats to clipboard
+  - **Keyboard Shortcut**: `Alt+Shift+Z` to trigger instant analysis
+  - **Privacy Focused**: All analysis happens locally on your device. Zero data tracking.
 
 ## 📥 Installation
 
-1. **Clone or Download** this repository.
-2. Open Chrome and navigate to `chrome://extensions/`.
-3. Enable **Developer mode** in the top right corner.
-4. Click **Load unpacked**.
-5. Select the folder containing this extension's files.
+1.  Clone this repository or download the ZIP.
+2.  Open Chrome and navigate to `chrome://extensions/`.
+3.  Enable **Developer mode** (top right toggle).
+4.  Click **Load unpacked** and select the extension folder.
 
-## 🛠️ Usage
+## 🛠 Usage
 
-### Analyze Selection
-1. Select any text on a webpage.
-2. Press `Ctrl+Shift+Q` OR Right-click and choose "Analyze Text Statistics".
-3. View the overlay with detailed stats.
-
-### Live Counting
-- **Tooltip:** Select text to see a small bubble with word count.
-- **Typing:** Click inside any text box/input to see a counter appear below it.
+1.  **Select text** on any webpage.
+2.  **Right-click** and choose "Count Words", OR use the shortcut `Alt+Shift+Z`.
+3.  View the overlay with all statistics.
+4.  **Click to Copy** all stats to your clipboard.
+5.  **Hover** over stats to see detailed explanations.
+6.  Customize your experience (including preferred readability formula) in the **Extension Settings**.
 
 ## 🤝 Support
 

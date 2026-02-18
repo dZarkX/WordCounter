@@ -1,3 +1,18 @@
+/* Font Face */
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../fonts/JetBrainsMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../fonts/JetBrainsMono-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
 :root {
     /* Light mode colors */
     --bg-primary: #ffffff;
@@ -53,7 +68,7 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'JetBrains Mono', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background: var(--bg-secondary);
     color: var(--text-primary);
     min-height: 100vh;
@@ -135,7 +150,7 @@ main {
     background: var(--card-bg);
     color: var(--text-primary);
     font-size: 14px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     cursor: pointer;
     transition: all 0.2s;
 }
@@ -148,6 +163,12 @@ main {
     outline: none;
     border-color: var(--accent-primary);
     box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.sub-setting {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 2px;
 }
 
 /* Toggle Switch */

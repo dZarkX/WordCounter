@@ -121,16 +121,52 @@
         "message": "Choose color scheme for the extension"
     },
     "enableLiveTooltip": {
-        "message": "Live tooltip above selection"
+        "message": "Tracking"
     },
     "liveTooltipHint": {
-        "message": "Shows word count near selected text in real-time"
+        "message": "Shows the count of words or characters right next to your cursor as you select text."
     },
     "enableTextFieldCounter": {
         "message": "Character counter in text fields"
     },
     "textFieldCounterHint": {
         "message": "Shows character count below focused text inputs and textareas"
+    },
+    "statWordFrequencyDesc": {
+        "message": "The 5 most frequently used words (excluding common stop words)."
+    },
+    "preferredReadabilityIndex": {
+        "message": "Readability Formula"
+    },
+    "statWordsDesc": {
+        "message": "How many words are in your selection."
+    },
+    "statCharactersDesc": {
+        "message": "The total number of letters, numbers, and symbols."
+    },
+    "statCharactersNoSpacesDesc": {
+        "message": "Total characters, but skipping the spaces."
+    },
+    "statAverageWordLengthDesc": {
+        "message": "How long your words are on average."
+    },
+    "statLongestWordDesc": {
+        "message": "The single longest word you used."
+    },
+    "statHyperlinksDesc": {
+        "message": "Number of web links found in the text."
+    },
+    "statSentencesDesc": {
+        "message": "How many full sentences are in the text."
+    },
+    "statReadingTimeDesc": {
+        "message": "How long it takes to read this (normal speed)."
+    },
+    "statSpeakingTimeDesc": {
+        "message": "How long it would take to say this out loud."
+    },
+    "statReadabilityDesc": {
+        "message": "A score showing if the text is easy or hard to read."
     },
     "copyStats": {
         "message": "📋 Copy stats"

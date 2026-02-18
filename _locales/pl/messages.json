@@ -50,6 +50,42 @@
     "statWordFrequency": {
         "message": "Najczęstsze słowa"
     },
+    "statWordFrequencyDesc": {
+        "message": "5 najczęściej występujących słów (z pominięciem spójników itp.)."
+    },
+    "preferredReadabilityIndex": {
+        "message": "Wzór czytelności"
+    },
+    "statWordsDesc": {
+        "message": "Ile słów znajduje się w zaznaczonym tekście."
+    },
+    "statCharactersDesc": {
+        "message": "Łączna liczba liter, cyfr i wszystkich znaków."
+    },
+    "statCharactersNoSpacesDesc": {
+        "message": "Liczba wszystkich znaków, ale bez liczenia spacji."
+    },
+    "statAverageWordLengthDesc": {
+        "message": "Średnia długość słów w Twoim tekście."
+    },
+    "statLongestWordDesc": {
+        "message": "Pojedyncze, najdłuższe słowo znalezione w tekście."
+    },
+    "statHyperlinksDesc": {
+        "message": "Liczba linków do stron internetowych."
+    },
+    "statSentencesDesc": {
+        "message": "Ile pełnych zdań znajduje się w tekście."
+    },
+    "statReadingTimeDesc": {
+        "message": "Jak długo zajmie przeczytanie tego tekstu po cichu."
+    },
+    "statSpeakingTimeDesc": {
+        "message": "Jak długo zajmie przeczytanie tego tekstu na głos."
+    },
+    "statReadabilityDesc": {
+        "message": "Wynik pokazujący, czy tekst jest prosty, czy trudny do czytania."
+    },
     "noTextSelected": {
         "message": "Nie zaznaczono tekstu"
     },
@@ -117,10 +153,10 @@
         "message": "Wybierz schemat kolorów dla rozszerzenia"
     },
     "enableLiveTooltip": {
-        "message": "Podgląd na żywo obok zaznaczenia"
+        "message": "Tracking"
     },
     "liveTooltipHint": {
-        "message": "Pokazuje liczbę słów obok zaznaczonego tekstu w czasie rzeczywistym"
+        "message": "Pokazuje licznik (słów lub znaków) tuż obok kursora podczas zaznaczania tekstu."
     },
     "enableTextFieldCounter": {
         "message": "Licznik znaków w polach tekstowych"

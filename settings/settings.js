@@ -19,7 +19,9 @@ const defaultSettings = {
     countReadingTime: true,
     countSentences: true,
     countReadability: true,
-    countWordFrequency: true
+    countWordFrequency: true,
+
+    preferredReadabilityIndex: 'flesch'
 };
 
 let saveTimeout = null;
@@ -78,6 +80,8 @@ async function loadSettings() {
         document.getElementById('countReadability').checked = settings.countReadability;
         document.getElementById('countWordFrequency').checked = settings.countWordFrequency;
 
+        document.getElementById('preferredReadabilityIndex').value = settings.preferredReadabilityIndex || 'flesch';
+
         applyTheme(settings.themeMode || 'auto');
     });
 }
@@ -103,7 +107,9 @@ function saveSettings() {
         countReadingTime: document.getElementById('countReadingTime').checked,
         countSentences: document.getElementById('countSentences').checked,
         countReadability: document.getElementById('countReadability').checked,
-        countWordFrequency: document.getElementById('countWordFrequency').checked
+        countWordFrequency: document.getElementById('countWordFrequency').checked,
+
+        preferredReadabilityIndex: document.getElementById('preferredReadabilityIndex').value
     };
 
     applyTheme(settings.themeMode);

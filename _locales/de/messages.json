@@ -50,11 +50,44 @@
     "statWordFrequency": {
         "message": "Häufigste Wörter"
     },
+    "statWordsDesc": {
+        "message": "Wie viele Wörter sich in deiner Auswahl befinden."
+    },
+    "statCharactersDesc": {
+        "message": "Die Gesamtzahl der Buchstaben, Zahlen und Symbole."
+    },
+    "statCharactersNoSpacesDesc": {
+        "message": "Gesamtzeichen, aber ohne Leerzeichen."
+    },
+    "statAverageWordLengthDesc": {
+        "message": "Wie lang deine Wörter im Durchschnitt sind."
+    },
+    "statLongestWordDesc": {
+        "message": "Das längste gefundene Wort."
+    },
+    "statHyperlinksDesc": {
+        "message": "Anzahl der gefundenen Weblinks."
+    },
+    "statSentencesDesc": {
+        "message": "Wie viele Sätze im Text enthalten sind."
+    },
+    "statReadingTimeDesc": {
+        "message": "Wie lange man zum Lesen braucht (normale Geschwindigkeit)."
+    },
+    "statSpeakingTimeDesc": {
+        "message": "Wie lange es dauert, dies laut vorzulesen."
+    },
+    "statReadabilityDesc": {
+        "message": "Bewertung, ob der Text leicht oder schwer zu lesen ist."
+    },
+    "statWordFrequencyDesc": {
+        "message": "Die 5 am häufigsten verwendeten Wörter."
+    },
     "noTextSelected": {
         "message": "Kein Text ausgewählt"
     },
     "selectTextHint": {
-        "message": "Text auf einer Seite markieren und Strg+Umschalt+Q oder Rechtsklick verwenden"
+        "message": "Text markieren und Strg+Umschalt+Q verwenden."
     },
     "openSettings": {
         "message": "Einstellungen"
@@ -63,31 +96,31 @@
         "message": "WordCounter Einstellungen"
     },
     "settingsSubtitle": {
-        "message": "Anzuzeigende Statistiken anpassen"
+        "message": "Dostosuj statystyki do wyświetlenia"
     },
     "activationSettings": {
-        "message": "Aktivierungseinstellungen"
+        "message": "Aktivierung"
     },
     "statisticsSettings": {
-        "message": "Anzuzeigende Statistiken"
+        "message": "Statistiken"
     },
     "featuresSettings": {
         "message": "Funktionen"
     },
     "enableKeyboardShortcut": {
-        "message": "Tastenkombination aktivieren (Strg+Umschalt+Q)"
+        "message": "Tastenkombination aktivieren"
     },
     "shortcutHint": {
-        "message": "Wenn deaktiviert, nur Kontextmenü oder Symbolklick verfügbar"
+        "message": "Strg+Umschalt+Q"
     },
     "enableBadgeCounter": {
-        "message": "Wortzähler im Badge beim Markieren anzeigen"
+        "message": "Symbol-Zähler"
     },
     "badgeCounterHint": {
-        "message": "Aktualisiert alle 0,5s die Anzahl der Wörter"
+        "message": "Zeigt Zähler im Symbol an"
     },
     "badgeDisplayMode": {
-        "message": "Badge zeigt:"
+        "message": "Anzeige:"
     },
     "badgeWords": {
         "message": "Wörter"
@@ -96,16 +129,16 @@
         "message": "Zeichen"
     },
     "badgeCharactersNoSpaces": {
-        "message": "Zeichen (ohne Leerzeichen)"
+        "message": "Zeichen (ohne LZ)"
     },
     "badgeDisplayModeHint": {
-        "message": "Wähle die Statistik für das Badge"
+        "message": "Wähle die Statistik"
     },
     "themeMode": {
         "message": "Design:"
     },
     "themeAuto": {
-        "message": "Auto (System)"
+        "message": "Auto"
     },
     "themeLight": {
         "message": "Hell"
@@ -114,19 +147,19 @@
         "message": "Dunkel"
     },
     "themeModeHint": {
-        "message": "Farbschema für die Erweiterung wählen"
+        "message": "Farbschema wählen"
     },
     "enableLiveTooltip": {
-        "message": "Live-Tooltip über der Auswahl"
+        "message": "Tracking"
     },
     "liveTooltipHint": {
-        "message": "Zeigt Wortzahl beim Markieren in Echtzeit an"
+        "message": "Zeigt Zähler direkt am Cursor beim Markieren."
     },
     "enableTextFieldCounter": {
-        "message": "Zeichenzähler in Textfeldern"
+        "message": "Textfeld-Zähler"
     },
     "textFieldCounterHint": {
-        "message": "Zeigt Zeichenanzahl unter aktiven Textfeldern an"
+        "message": "Zeigt Zähler unter Textfeldern."
     },
     "copyStats": {
         "message": "📋 Kopieren"
@@ -138,6 +171,6 @@
         "message": "✓ Gespeichert!"
     },
     "settingsError": {
-        "message": "✗ Fehler beim Speichern"
+        "message": "✗ Fehler"
     }
 }

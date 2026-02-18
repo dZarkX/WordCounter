@@ -40,12 +40,12 @@ function injectOverlayCSS() {
     }
 }
 
-// Create or get Live Tooltip
-function getLiveTooltip() {
+// Create or get Tracking Tooltip
+function getTrackingTooltip() {
     if (!liveTooltip) {
         liveTooltip = document.createElement('div');
-        liveTooltip.id = 'wordcounter-live-tooltip';
-        liveTooltip.className = 'wordcounter-live-tooltip';
+        liveTooltip.id = 'wordcounter-tracking-tooltip';
+        liveTooltip.className = 'wordcounter-tracking-tooltip';
         document.body.appendChild(liveTooltip);
     }
     return liveTooltip;
@@ -114,7 +114,7 @@ function showOverlay(stats, currentSettings, labels) {
     // Copy Button
     const copyBtn = document.createElement('button');
     copyBtn.className = 'wordcounter-copy-btn';
-    copyBtn.innerHTML = labels.copyStats || '📋 Copy'; // Fallback
+    copyBtn.innerHTML = labels.copyStats || '📋 Copy';
     copyBtn.onclick = () => copyStatsToClipboard(stats, labels, copyBtn);
 
     // Close Button
@@ -134,10 +134,15 @@ function showOverlay(stats, currentSettings, labels) {
     grid.className = 'wordcounter-grid';
 
     // Helper to add stats
-    const addStat = (label, value, fullWidth = false) => {
+    const addStat = (label, value, tooltipKey, fullWidth = false) => {
         const item = document.createElement('div');
         item.className = 'wordcounter-stat';
         if (fullWidth) item.classList.add('full-width');
+
+        // Add tooltip if description exists (always on)
+        if (labels[tooltipKey + 'Desc']) {
+            item.setAttribute('data-tooltip', labels[tooltipKey + 'Desc']);
+        }
 
         const labelEl = document.createElement('div');
         labelEl.className = 'wordcounter-label';
@@ -153,21 +158,28 @@ function showOverlay(stats, currentSettings, labels) {
     };
 
     // Add stats based on settings
-    if (settings.countWords) addStat(labels.words, stats.words);
-    if (settings.countCharacters) addStat(labels.characters, stats.characters);
-    if (settings.countCharactersNoSpaces) addStat(labels.charactersNoSpaces, stats.charactersNoSpaces);
-    if (settings.countAverageWordLength) addStat(labels.averageWordLength, stats.averageWordLength);
+    if (settings.countWords) addStat(labels.words, stats.words, 'statWords');
+    if (settings.countCharacters) addStat(labels.characters, stats.characters, 'statCharacters');
+    if (settings.countCharactersNoSpaces) addStat(labels.charactersNoSpaces, stats.charactersNoSpaces, 'statCharactersNoSpaces');
+    if (settings.countAverageWordLength) addStat(labels.averageWordLength, stats.averageWordLength, 'statAverageWordLength');
 
-    if (settings.countSentences) addStat(labels.sentences, stats.sentences);
-    if (settings.countReadingTime) addStat(labels.readingTime, stats.readingTime);
-    if (settings.countSpeakingTime) addStat(labels.speakingTime, stats.speakingTime);
-    if (settings.countReadability) addStat(labels.readability, stats.readability);
+    if (settings.countSentences) addStat(labels.sentences, stats.sentences, 'statSentences');
+    if (settings.countReadingTime) addStat(labels.readingTime, stats.readingTime, 'statReadingTime');
+    if (settings.countSpeakingTime) addStat(labels.speakingTime, stats.speakingTime, 'statSpeakingTime');
 
-    if (settings.countLongestWord) addStat(labels.longestWord, stats.longestWord, true);
-    if (settings.countWordFrequency && stats.wordFrequency && stats.wordFrequency.length > 0) {
-        addStat(labels.wordFrequency, stats.wordFrequency.join(', '), true);
+    if (settings.countReadability) {
+        // Use label for the specific index if available, or generic 'Readability'
+        const indexKey = 'stat' + (stats.readabilityIndex ? stats.readabilityIndex.charAt(0).toUpperCase() + stats.readabilityIndex.slice(1) : 'Flesch');
+        addStat(labels.readability, stats.readability, 'statReadability');
+        // Note: We use 'statReadability' generic tooltip or we could use specific ones
+        // Actually stats.readability contains the label text (e.g. "FRE 60").
     }
-    if (settings.countHyperlinks && stats.hyperlinks > 0) addStat(labels.hyperlinks, stats.hyperlinks);
+
+    if (settings.countLongestWord) addStat(labels.longestWord, stats.longestWord, 'statLongestWord', true);
+    if (settings.countWordFrequency && stats.wordFrequency && stats.wordFrequency.length > 0) {
+        addStat(labels.wordFrequency, stats.wordFrequency.join(', '), 'statWordFrequency', true);
+    }
+    if (settings.countHyperlinks && stats.hyperlinks > 0) addStat(labels.hyperlinks, stats.hyperlinks, 'statHyperlinks');
 
     container.appendChild(grid);
     overlay.appendChild(container); // Add container to overlay
@@ -193,8 +205,17 @@ function copyStatsToClipboard(stats, labels, btnElement) {
     const parts = [];
     if (settings.countWords) parts.push(`${labels.words}: ${stats.words}`);
     if (settings.countCharacters) parts.push(`${labels.characters}: ${stats.characters}`);
+    if (settings.countCharactersNoSpaces) parts.push(`${labels.charactersNoSpaces}: ${stats.charactersNoSpaces}`);
+    if (settings.countAverageWordLength) parts.push(`${labels.averageWordLength}: ${stats.averageWordLength}`);
+
     if (settings.countSentences) parts.push(`${labels.sentences}: ${stats.sentences}`);
     if (settings.countReadingTime) parts.push(`${labels.readingTime}: ${stats.readingTime}`);
+    if (settings.countSpeakingTime) parts.push(`${labels.speakingTime}: ${stats.speakingTime}`);
+
+    if (settings.countReadability) parts.push(`${labels.readability}: ${stats.readability}`);
+
+    if (settings.countLongestWord) parts.push(`${labels.longestWord}: ${stats.longestWord}`);
+    if (settings.countWordFrequency) parts.push(`${labels.wordFrequency}: ${stats.wordFrequency.join(', ')}`);
 
     const text = parts.join(' | ');
 
@@ -215,16 +236,37 @@ function copyStatsToClipboard(stats, labels, btnElement) {
 
 // --- Live Tooltip & Text Field Functions ---
 
-function updateLiveTooltip(text) {
-    const tooltip = getLiveTooltip();
+function updateTrackingTooltip(text) {
+    const tooltip = getTrackingTooltip();
 
     if (!settings.enableLiveTooltip || !text || text.trim().length === 0) {
         tooltip.style.display = 'none';
         return;
     }
 
-    const wordCount = text.trim().split(/\s+/).filter(w => w.length > 0).length;
-    if (wordCount === 0) {
+    // Determine count based on badge settings
+    let count = 0;
+    let unitLabel = '';
+
+    const words = text.trim().split(/\s+/).filter(w => w.length > 0);
+
+    switch (settings.badgeDisplayMode) {
+        case 'characters':
+            count = text.length;
+            unitLabel = chrome.i18n.getMessage('statCharacters') || 'chars';
+            break;
+        case 'charactersNoSpaces':
+            count = text.replace(/\s/g, '').length;
+            unitLabel = chrome.i18n.getMessage('statCharactersNoSpaces') || 'chars (no space)';
+            break;
+        case 'words':
+        default:
+            count = words.length;
+            unitLabel = chrome.i18n.getMessage('statWords') || 'words';
+            break;
+    }
+
+    if (count === 0) {
         tooltip.style.display = 'none';
         return;
     }
@@ -236,7 +278,7 @@ function updateLiveTooltip(text) {
     const range = selection.getRangeAt(0);
     const rect = range.getBoundingClientRect();
 
-    tooltip.textContent = `${wordCount} words`;
+    tooltip.textContent = `${count} ${unitLabel}`;
     tooltip.style.display = 'block';
 
     // Position above selection
@@ -310,7 +352,7 @@ async function startSelectionMonitoring() {
         const text = selection.toString();
 
         if (settings.enableLiveTooltip) {
-            updateLiveTooltip(text);
+            updateTrackingTooltip(text);
         }
 
         if (settings.showBadgeCounter) {

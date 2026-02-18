@@ -50,44 +50,77 @@
     "statWordFrequency": {
         "message": "Palavras frequentes"
     },
+    "statWordsDesc": {
+        "message": "Quantas palavras há na sua seleção."
+    },
+    "statCharactersDesc": {
+        "message": "Número total de letras, números e símbolos."
+    },
+    "statCharactersNoSpacesDesc": {
+        "message": "Total de caracteres, sem contar os espaços."
+    },
+    "statAverageWordLengthDesc": {
+        "message": "Qual o comprimento médio das suas palavras."
+    },
+    "statLongestWordDesc": {
+        "message": "A palavra mais longa encontrada."
+    },
+    "statHyperlinksDesc": {
+        "message": "Número de links da web encontrados."
+    },
+    "statSentencesDesc": {
+        "message": "Quantas frases completas existem no texto."
+    },
+    "statReadingTimeDesc": {
+        "message": "Quanto tempo leva para ler (velocidade normal)."
+    },
+    "statSpeakingTimeDesc": {
+        "message": "Quanto tempo levaria para ler em voz alta."
+    },
+    "statReadabilityDesc": {
+        "message": "Pontuação que indica se o texto é fácil ou difícil de ler."
+    },
+    "statWordFrequencyDesc": {
+        "message": "As 5 palavras mais frequentes."
+    },
     "noTextSelected": {
-        "message": "Nenhum texto selecionado"
+        "message": "Sem seleção"
     },
     "selectTextHint": {
-        "message": "Selecione texto em uma página e use Ctrl+Shift+Q ou o menu de contexto"
+        "message": "Selecione o texto e use Ctrl+Shift+Q."
     },
     "openSettings": {
         "message": "Configurações"
     },
     "settingsTitle": {
-        "message": "Configurações WordCounter"
+        "message": "Configurações"
     },
     "settingsSubtitle": {
-        "message": "Personalize as estatísticas a exibir"
+        "message": "Dostosuj statystyki do wyświetlenia"
     },
     "activationSettings": {
-        "message": "Configurações de ativação"
+        "message": "Ativação"
     },
     "statisticsSettings": {
-        "message": "Estatísticas a exibir"
+        "message": "Estatísticas"
     },
     "featuresSettings": {
-        "message": "Funcionalidades"
+        "message": "Funções"
     },
     "enableKeyboardShortcut": {
-        "message": "Ativar atalho de teclado (Ctrl+Shift+Q)"
+        "message": "Atalho de teclado"
     },
     "shortcutHint": {
-        "message": "Quando desativado, só pode usar o menu de contexto ou clicar no ícone"
+        "message": "Ctrl+Shift+Q"
     },
     "enableBadgeCounter": {
-        "message": "Mostrar contador no ícone ao selecionar"
+        "message": "Contador no ícone"
     },
     "badgeCounterHint": {
-        "message": "Atualiza a cada 0,5s mostrando a contagem de palavras"
+        "message": "Mostrar contador no ícone"
     },
     "badgeDisplayMode": {
-        "message": "O ícone mostra:"
+        "message": "Mostrar:"
     },
     "badgeWords": {
         "message": "Palavras"
@@ -96,16 +129,16 @@
         "message": "Caracteres"
     },
     "badgeCharactersNoSpaces": {
-        "message": "Caracteres (sem espaços)"
+        "message": "Caracteres (sem esp.)"
     },
     "badgeDisplayModeHint": {
-        "message": "Escolha a estatística para exibir no ícone"
+        "message": "Escolha a estatística"
     },
     "themeMode": {
         "message": "Tema:"
     },
     "themeAuto": {
-        "message": "Auto (Sistema)"
+        "message": "Auto"
     },
     "themeLight": {
         "message": "Claro"
@@ -114,19 +147,19 @@
         "message": "Escuro"
     },
     "themeModeHint": {
-        "message": "Escolha o esquema de cores para a extensão"
+        "message": "Escolha o esquema de cores"
     },
     "enableLiveTooltip": {
-        "message": "Tooltip ao vivo sobre a seleção"
+        "message": "Tracking"
     },
     "liveTooltipHint": {
-        "message": "Mostra contagem de palavras perto do texto selecionado em tempo real"
+        "message": "Mostra o contador ao lado do cursor ao selecionar o texto."
     },
     "enableTextFieldCounter": {
-        "message": "Contador de caracteres em campos de texto"
+        "message": "Contador de campos"
     },
     "textFieldCounterHint": {
-        "message": "Mostra contagem de caracteres abaixo dos campos de texto ativos"
+        "message": "Mostra contador sob os campos de texto."
     },
     "copyStats": {
         "message": "📋 Copiar"
@@ -138,6 +171,6 @@
         "message": "✓ Salvo!"
     },
     "settingsError": {
-        "message": "✗ Erro ao salvar"
+        "message": "✗ Erro"
     }
 }

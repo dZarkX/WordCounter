@@ -50,11 +50,44 @@
     "statWordFrequency": {
         "message": "Частые слова"
     },
+    "statWordsDesc": {
+        "message": "Сколько слов в вашем выделении."
+    },
+    "statCharactersDesc": {
+        "message": "Общее количество букв, цифр и символов."
+    },
+    "statCharactersNoSpacesDesc": {
+        "message": "Всего символов, но без пробелов."
+    },
+    "statAverageWordLengthDesc": {
+        "message": "Средняя длина слов в вашем тексте."
+    },
+    "statLongestWordDesc": {
+        "message": "Самое длинное слово, найденное в тексте."
+    },
+    "statHyperlinksDesc": {
+        "message": "Количество найденных веб-ссылок."
+    },
+    "statSentencesDesc": {
+        "message": "Сколько полных предложений в тексте."
+    },
+    "statReadingTimeDesc": {
+        "message": "Сколько времени займет чтение (обычная скорость)."
+    },
+    "statSpeakingTimeDesc": {
+        "message": "Сколько времени займет чтение этого вслух."
+    },
+    "statReadabilityDesc": {
+        "message": "Оценка, показывающая, легко или трудно читать текст."
+    },
+    "statWordFrequencyDesc": {
+        "message": "5 самых часто используемых слов."
+    },
     "noTextSelected": {
         "message": "Текст не выделен"
     },
     "selectTextHint": {
-        "message": "Выделите текст на странице и нажмите Ctrl+Shift+Q или используйте контекстное меню"
+        "message": "Выделите текст и нажмите Ctrl+Shift+Q."
     },
     "openSettings": {
         "message": "Настройки"
@@ -63,31 +96,31 @@
         "message": "Настройки WordCounter"
     },
     "settingsSubtitle": {
-        "message": "Настройте отображаемую статистику"
+        "message": "Настройка отображаемой статистики"
     },
     "activationSettings": {
-        "message": "Настройки активации"
+        "message": "Активация"
     },
     "statisticsSettings": {
-        "message": "Отображаемая статистика"
+        "message": "Статистика"
     },
     "featuresSettings": {
         "message": "Функции"
     },
     "enableKeyboardShortcut": {
-        "message": "Включить сочетание клавиш (Ctrl+Shift+Q)"
+        "message": "Сочетание клавиш"
     },
     "shortcutHint": {
-        "message": "Когда отключено, доступно только контекстное меню или клик по иконке"
+        "message": "Ctrl+Shift+Q"
     },
     "enableBadgeCounter": {
-        "message": "Показывать счётчик в иконке при выделении"
+        "message": "Счётчик в иконке"
     },
     "badgeCounterHint": {
-        "message": "Обновляется каждые 0,5с, показывая количество слов"
+        "message": "Показывает счётчик в иконке при выделении"
     },
     "badgeDisplayMode": {
-        "message": "Иконка показывает:"
+        "message": "Показывать:"
     },
     "badgeWords": {
         "message": "Слова"
@@ -96,16 +129,16 @@
         "message": "Символы"
     },
     "badgeCharactersNoSpaces": {
-        "message": "Символы (без пробелов)"
+        "message": "Символы (без пр.)"
     },
     "badgeDisplayModeHint": {
-        "message": "Выберите статистику для отображения в иконке"
+        "message": "Выберите статистику"
     },
     "themeMode": {
         "message": "Тема:"
     },
     "themeAuto": {
-        "message": "Авто (Система)"
+        "message": "Авто"
     },
     "themeLight": {
         "message": "Светлая"
@@ -114,19 +147,19 @@
         "message": "Тёмная"
     },
     "themeModeHint": {
-        "message": "Выберите цветовую схему для расширения"
+        "message": "Выберите цветовую схему"
     },
     "enableLiveTooltip": {
-        "message": "Подсказка в реальном времени над выделением"
+        "message": "Tracking"
     },
     "liveTooltipHint": {
-        "message": "Показывает количество слов рядом с выделенным текстом в реальном времени"
+        "message": "Показывает счётчик прямо у курсора при выделении."
     },
     "enableTextFieldCounter": {
-        "message": "Счётчик символов в текстовых полях"
+        "message": "Счётчик в полях"
     },
     "textFieldCounterHint": {
-        "message": "Показывает количество символов под активными текстовыми полями"
+        "message": "Счётчик под текстовыми полями."
     },
     "copyStats": {
         "message": "📋 Копировать"
@@ -138,6 +171,6 @@
         "message": "✓ Сохранено!"
     },
     "settingsError": {
-        "message": "✗ Ошибка сохранения"
+        "message": "✗ Ошибка"
     }
 }
