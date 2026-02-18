@@ -174,12 +174,18 @@ function initWordCounter() {
         if (settings.countReadingTime) addStat(labels.readingTime, stats.readingTime, 'statReadingTime');
         if (settings.countSpeakingTime) addStat(labels.speakingTime, stats.speakingTime, 'statSpeakingTime');
 
+        if (settings.countLongestWord) addStat(labels.longestWord, stats.longestWord, 'statLongestWord', true);
+        if (settings.countWordFrequency && stats.wordFrequency && stats.wordFrequency.length > 0) {
+            addStat(labels.wordFrequency, stats.wordFrequency.join(', '), 'statWordFrequency', true);
+        }
+        if (settings.countHyperlinks && stats.hyperlinks > 0) addStat(labels.hyperlinks, stats.hyperlinks, 'statHyperlinks');
+
         if (settings.countReadability) {
             const readabilityLabel = labels.formulaName || labels.readability;
             const readabilityValue = stats.readability;
 
             const item = document.createElement('div');
-            item.className = 'wordcounter-stat';
+            item.className = 'wordcounter-stat full-width'; // Made full-width
 
             // Use language-specific ELI5 description for tooltip
             if (labels.formulaDesc) {
@@ -198,12 +204,6 @@ function initWordCounter() {
             item.appendChild(valueEl);
             grid.appendChild(item);
         }
-
-        if (settings.countLongestWord) addStat(labels.longestWord, stats.longestWord, 'statLongestWord', true);
-        if (settings.countWordFrequency && stats.wordFrequency && stats.wordFrequency.length > 0) {
-            addStat(labels.wordFrequency, stats.wordFrequency.join(', '), 'statWordFrequency', true);
-        }
-        if (settings.countHyperlinks && stats.hyperlinks > 0) addStat(labels.hyperlinks, stats.hyperlinks, 'statHyperlinks');
 
         container.appendChild(grid);
         overlay.appendChild(container); // Add container to overlay

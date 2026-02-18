@@ -1,73 +1,64 @@
-# WordCounter - Advanced Text Analytics for Chrome
+# WordCounter - Real-time Text Analytics & Readability Chrome Extension
 
-![WordCounter Banner](https://via.placeholder.com/1200x600/667eea/ffffff?text=WordCounter+v2.0)
+![WordCounter Banner](https://via.placeholder.com/1200x400/667eea/ffffff?text=WordCounter+v2.3)
 
-**WordCounter** is a powerful, minimalist browser extension that provides real-time text statistics for any selected text or input field. Designed for writers, editors, students, and SEO professionals who need immediate insights without leaving their current tab.
+**WordCounter** is a lightweight, privacy-focused Chrome extension that provides comprehensive, real-time text statistics. Whether you're a professional writer, a student, or an SEO specialist, WordCounter gives you instant insights into readability, word frequency, and text complexity.
 
-## ✨ Key Features
+## 🚀 Key Features
 
-### 📊 Comprehensive Statistics
-Instantly analyze selected text with detailed metrics:
-## ✨ Features
+### 📊 Advanced Text Metrics
+- **Word & Character Counts**: Instantly see length with or without spaces.
+- **Reading & Speaking Time**: Estimated based on average human speeds.
+- **Structural Analysis**: Sentence and paragraph counts at a glance.
+- **Deep Insights**: Identifies the **longest word** and **top word frequency**.
 
-- **📊 Comprehensive Stats**:
-  - Word count, character count (with/without spaces)
-  - Sentence and paragraph count
-  - Average word length and longest word
-  - **Reading & Speaking Time** estimation
-  - ** Advanced Readability Analysis**:
-  - Automatically selects the most scientifically accurate formula per language:
-    - **English:** Flesch-Kincaid Grade Level
-    - **Polish:** Indeks FOG (Polish adaptation)
-    - **German:** Amstad Index
-    - **Spanish:** Flesch-Szigriszt (Perspicuidad)
-    - **French/Portuguese:** LIX Index
-    - **Italian:** Indeks Gulpease
-    - **Russian:** Oborneva FRE adaptation
-  - **Clearness Score**: Normalized 0-100% percentage for all indices.
-  - **ELI5 Descriptions**: Hover over the score to understand the scientific model.
-- **Top Word Frequency** analysis
+### 🧠 Scientific Readability Analysis
+WordCounter automatically adapts its mathematical models based on your text's language:
+- **English**: Flesch-Kincaid Grade Level
+- **Polish**: Polish adaptation of the Fog Index (Indeks FOG)
+- **German**: Amstad Index (optimized for long German words)
+- **Spanish**: Perspicuidad (Flesch-Szigriszt)
+- **French/Portuguese**: LIX Index (word-length based)
+- **Italian**: Indice Gulpease (grammar-specific)
+- **Russian**: Oborneva FRE Adaptation
 
-- **🎨 Modern UI/UX**:
-  - **JetBrains Mono** font for excellent legibility
-  - **Tracking**: Floating word count following your selection (syncs with badge).
-  - **Text Field Counter**: Instant stats for input fields.
-  - **Dark/Light Mode** support (automatic detection).
-  - **Expert Tooltips** explaining every metric.
-
-- **🌍 Internationalization**:
-  - Full support for English, Polish, German, Spanish, French, Italian, Portuguese, and Russian.
-
-- **🚀 Productivity**:
-  - **One-click Copy**: Export all your selected stats to clipboard.
-  - **Keyboard Shortcut**: `Ctrl+Shift+Q` (Windows/Linux) or `Cmd+Shift+Q` (Mac) to trigger instant analysis.
-  - **Privacy Focused**: All analysis happens locally on your device. Zero data tracking.
-
-## 📥 Installation
-
-1.  Clone this repository or download the ZIP.
-2.  Open Chrome and navigate to `chrome://extensions/`.
-3.  Enable **Developer mode** (top right toggle).
-4.  Click **Load unpacked** and select the extension folder.
+### 🎨 Modular UI & Productivity
+- **Live Tooltip (Tracking)**: A minimalist counter that follows your cursor during selection.
+- **Inline Counter**: Real-time stats appearing inside/below active text fields and textareas.
+- **Theme Support**: Automatically syncs with your system's Dark or Light mode.
+- **Expert Descriptions (ELI5)**: Hover over any metric to see a simplified explanation of the science behind it.
 
 ## 🛠 Usage
 
-1.  **Select text** on any webpage.
-2.  **Right-click** and choose "Count Words", OR use the shortcut `Ctrl+Shift+Q`.
-3.  View the overlay with all statistics.
-4.  **Click to Copy** all stats to your clipboard.
-5.  **Hover** over stats to see expert explanations.
-6.  Customize your experience in the **Extension Settings**.
+1. **Select text** on any website.
+2. **Right-click** and select "Analyze Text Statistics" or use **Ctrl+Shift+Q**.
+3. **Check the popup** by clicking the extension icon for a quick summary.
+4. **Copy one-click**: Use the Copy button to export all stats to your clipboard.
 
-## 🤝 Support
+## 🔒 Privacy First
+- **Zero Data Collection**: All processing happens entirely within your browser. 
+- **No External Servers**: Your text never leaves your local machine.
 
-If you find this extension useful, consider supporting development:
+## 📜 Changelog
 
-<a href="https://buymeacoffee.com/3mon" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-<a href="https://ko-fi.com/3mon_" target="_blank"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+### v2.3.0 - The Readability Update
+- **New Readability Engine**: Integrated 7 language-specific mathematical models.
+- **ELI5 Integration**: Added easy-to-understand scientific tooltips for all metrics.
+- **Auto-Injection**: The extension now works on existing tabs immediately after install/update without needing a page refresh.
+- **UI Dimensional Optimization**: Compressed and densified the layout (-15% overall, -30% popup content, -50% settings) for maximum space efficiency.
+- **Full Localization**: Optimized support for English, Polish, German, Spanish, French, Italian, Portuguese, and Russian.
 
-## 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
+### v2.2.0 - Tracking & Tooltips
+- Added "Tracking" tooltip following selection.
+- Refined badge counter logic.
+- Implemented character counter for input fields.
+
+## 📥 Installation
+
+1. Clone this repository.
+2. Go to `chrome://extensions/` in Chrome.
+3. Enable "Developer mode".
+4. Click "Load unpacked" and select the extension folder.
 
 ---
-Made with ❤️ by [dZarkX](https://github.com/dZarkX)
+Made with ❤️ for writers everywhere.

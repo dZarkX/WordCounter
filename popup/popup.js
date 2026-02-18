@@ -98,17 +98,17 @@ async function displayStats(text, settings) {
     if (settings.countReadingTime) createStat(chrome.i18n.getMessage('statReadingTime'), stats.readingTime);
     if (settings.countSpeakingTime) createStat(chrome.i18n.getMessage('statSpeakingTime'), stats.speakingTime);
 
-    if (settings.countReadability) {
-        // Use formula name as label in popup
-        const formulaName = chrome.i18n.getMessage('formula_' + (settings.readabilityLanguage || 'en')) || chrome.i18n.getMessage('statReadability');
-        createStat(formulaName, stats.readability);
-    }
-
     if (settings.countLongestWord) createStat(chrome.i18n.getMessage('statLongestWord'), stats.longestWord, true);
     if (settings.countWordFrequency && stats.wordFrequency && stats.wordFrequency.length > 0) {
         createStat(chrome.i18n.getMessage('statWordFrequency'), stats.wordFrequency.join(', '), true);
     }
     if (settings.countHyperlinks && stats.hyperlinks > 0) createStat(chrome.i18n.getMessage('statHyperlinks'), stats.hyperlinks);
+
+    if (settings.countReadability) {
+        // Use formula name as label in popup
+        const formulaName = chrome.i18n.getMessage('formula_' + (settings.readabilityLanguage || 'en')) || chrome.i18n.getMessage('statReadability');
+        createStat(formulaName, stats.readability, true); // Made full-width
+    }
 
     // Apply theme
     applyTheme(settings.themeMode);
