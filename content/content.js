@@ -113,7 +113,7 @@ function initWordCounter() {
 
         const title = document.createElement('div');
         title.className = 'wordcounter-title';
-        title.innerHTML = '<span class="wordcounter-icon">📊</span> WordCounter';
+        title.innerHTML = `<img src="${chrome.runtime.getURL('icon.png')}" alt="Logo" style="height: 20px; vertical-align: middle; margin-right: 8px;"> WordCounter`;
 
         const actions = document.createElement('div');
         actions.className = 'wordcounter-actions';
