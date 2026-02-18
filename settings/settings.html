@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="settingsTitle">WordCounter Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1 data-i18n="settingsTitle">⚙️ Settings</h1>
+            <p class="subtitle" data-i18n="settingsSubtitle">Customize what statistics to display</p>
+        </header>
+
+        <main>
+            <section class="settings-section">
+                <h2 data-i18n="activationSettings">Activation Settings</h2>
+                <div class="setting-item">
+                    <label class="toggle-label">
+                        <input type="checkbox" id="shortcutEnabled" checked>
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-text" data-i18n="enableKeyboardShortcut">Enable Keyboard Shortcut
+                            (Ctrl+Shift+Q)</span>
+                    </label>
+                    <p class="hint" data-i18n="shortcutHint">When disabled, you can only use the context menu or icon
+                        click</p>
+                </div>
+
+                <div class="setting-item">
+                    <label class="toggle-label">
+                        <input type="checkbox" id="showBadgeCounter" checked>
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-text" data-i18n="enableBadgeCounter">Show word count in badge while
+                            selecting</span>
+                    </label>
+                    <p class="hint" data-i18n="badgeCounterHint">Updates every 0.5s to show word count of selected text
+                    </p>
+                </div>
+
+                <div class="setting-item">
+                    <label for="badgeDisplayMode" class="setting-label" data-i18n="badgeDisplayMode">Badge
+                        shows:</label>
+                    <select id="badgeDisplayMode" class="setting-select">
+                        <option value="words" data-i18n="badgeWords">Words</option>
+                        <option value="characters" data-i18n="badgeCharacters">Characters</option>
+                        <option value="charactersNoSpaces" data-i18n="badgeCharactersNoSpaces">Characters (no spaces)
+                        </option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label class="toggle-label">
+                        <input type="checkbox" id="enableLiveTooltip">
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-text" data-i18n="enableLiveTooltip">Live tooltip above selection</span>
+                    </label>
+                    <p class="hint" data-i18n="liveTooltipHint">Shows word count near selected text in real-time</p>
+                </div>
+
+                <div class="setting-item">
+                    <label class="toggle-label">
+                        <input type="checkbox" id="enableTextFieldCounter">
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-text" data-i18n="enableTextFieldCounter">Character counter in text
+                            fields</span>
+                    </label>
+                    <p class="hint" data-i18n="textFieldCounterHint">Shows character count below focused text inputs and
+                        textareas</p>
+                </div>
+
+                <div class="setting-item">
+                    <label for="themeMode" class="setting-label" data-i18n="themeMode">Theme:</label>
+                    <select id="themeMode" class="setting-select">
+                        <option value="auto" data-i18n="themeAuto">Auto (System)</option>
+                        <option value="light" data-i18n="themeLight">Light</option>
+                        <option value="dark" data-i18n="themeDark">Dark</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="settings-section">
+                <h2 data-i18n="statisticsSettings">Statistics to Display</h2>
+
+                <div class="checkbox-grid">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countWords" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statWords">Words</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countCharacters" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statCharacters">Characters</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countCharactersNoSpaces" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statCharactersNoSpaces">Chars (no spaces)</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countAverageWordLength" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statAverageWordLength">Avg word length</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countLongestWord" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statLongestWord">Longest word</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countHyperlinks" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statHyperlinks">Hyperlinks</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countReadingTime" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statReadingTime">Reading time</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countSentences" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statSentences">Sentences</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countReadability" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statReadability">Readability</span>
+                    </label>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="countWordFrequency" checked>
+                        <span class="checkmark"></span>
+                        <span data-i18n="statWordFrequency">Top words</span>
+                    </label>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <span id="saveIndicator" class="save-indicator"></span>
+
+            <div class="support-buttons">
+                <a href="https://buymeacoffee.com/3mon" target="_blank" class="support-btn bmc-btn">
+                    ☕ Buy Me a Coffee
+                </a>
+                <a href="https://ko-fi.com/3mon_" target="_blank" class="support-btn kofi-btn">
+                    ❤️ Ko-fi
+                </a>
+            </div>
+            <div class="support-buttons" style="margin-top: 8px;">
+                <a href="https://github.com/dZarkX/WordCounter" target="_blank" class="support-btn github-btn">
+                    ⭐ GitHub / Feedback
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="settings.js"></script>
+</body>
+
+</html>

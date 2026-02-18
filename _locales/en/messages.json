@@ -1,0 +1,147 @@
+{
+    "extensionName": {
+        "message": "WordCounter",
+        "description": "Name of the extension"
+    },
+    "extensionDescription": {
+        "message": "Analyze selected text with comprehensive statistics: word count, reading time, readability, and more.",
+        "description": "Description of the extension"
+    },
+    "contextMenuTitle": {
+        "message": "Analyze Text Statistics",
+        "description": "Context menu item title"
+    },
+    "commandDescription": {
+        "message": "Analyze selected text",
+        "description": "Keyboard shortcut command description"
+    },
+    "statWords": {
+        "message": "Words"
+    },
+    "statCharacters": {
+        "message": "Characters"
+    },
+    "statCharactersNoSpaces": {
+        "message": "Chars (no spaces)"
+    },
+    "statAverageWordLength": {
+        "message": "Avg word length"
+    },
+    "statLongestWord": {
+        "message": "Longest word"
+    },
+    "statHyperlinks": {
+        "message": "Hyperlinks"
+    },
+    "statReadingTime": {
+        "message": "Reading time"
+    },
+    "statSpeakingTime": {
+        "message": "Speaking time"
+    },
+    "statSentences": {
+        "message": "Sentences"
+    },
+    "statParagraphs": {
+        "message": "Paragraphs"
+    },
+    "statAvgSentenceLength": {
+        "message": "Avg sentence length"
+    },
+    "statReadability": {
+        "message": "Readability"
+    },
+    "statWordFrequency": {
+        "message": "Top words"
+    },
+    "noTextSelected": {
+        "message": "No text selected"
+    },
+    "selectTextHint": {
+        "message": "Select text on a page and use Ctrl+Shift+Q or right-click menu"
+    },
+    "openSettings": {
+        "message": "Settings"
+    },
+    "settingsTitle": {
+        "message": "WordCounter Settings"
+    },
+    "settingsSubtitle": {
+        "message": "Customize what statistics to display"
+    },
+    "activationSettings": {
+        "message": "Activation Settings"
+    },
+    "statisticsSettings": {
+        "message": "Statistics to Display"
+    },
+    "featuresSettings": {
+        "message": "Features"
+    },
+    "enableKeyboardShortcut": {
+        "message": "Enable Keyboard Shortcut (Ctrl+Shift+Q)"
+    },
+    "shortcutHint": {
+        "message": "When disabled, you can only use the context menu or icon click"
+    },
+    "enableBadgeCounter": {
+        "message": "Show word count in badge while selecting"
+    },
+    "badgeCounterHint": {
+        "message": "Updates every 0.5s to show word count of selected text"
+    },
+    "badgeDisplayMode": {
+        "message": "Badge shows:"
+    },
+    "badgeWords": {
+        "message": "Words"
+    },
+    "badgeCharacters": {
+        "message": "Characters"
+    },
+    "badgeCharactersNoSpaces": {
+        "message": "Characters (no spaces)"
+    },
+    "badgeDisplayModeHint": {
+        "message": "Choose what statistic to display in the badge"
+    },
+    "themeMode": {
+        "message": "Theme:"
+    },
+    "themeAuto": {
+        "message": "Auto (System)"
+    },
+    "themeLight": {
+        "message": "Light"
+    },
+    "themeDark": {
+        "message": "Dark"
+    },
+    "themeModeHint": {
+        "message": "Choose color scheme for the extension"
+    },
+    "enableLiveTooltip": {
+        "message": "Live tooltip above selection"
+    },
+    "liveTooltipHint": {
+        "message": "Shows word count near selected text in real-time"
+    },
+    "enableTextFieldCounter": {
+        "message": "Character counter in text fields"
+    },
+    "textFieldCounterHint": {
+        "message": "Shows character count below focused text inputs and textareas"
+    },
+    "copyStats": {
+        "message": "📋 Copy stats"
+    },
+    "statsCopied": {
+        "message": "✓ Copied!"
+    },
+    "settingsSaved": {
+        "message": "Settings saved!"
+    },
+    "settingsError": {
+        "message": "Error saving settings"
+    }
+}

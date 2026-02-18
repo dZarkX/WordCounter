@@ -1,0 +1,143 @@
+{
+    "extensionName": {
+        "message": "WordCounter"
+    },
+    "extensionDescription": {
+        "message": "Анализируйте выделенный текст с подробной статистикой: количество слов, время чтения, читаемость и многое другое."
+    },
+    "contextMenuTitle": {
+        "message": "Анализ статистики текста"
+    },
+    "commandDescription": {
+        "message": "Анализировать выделенный текст"
+    },
+    "statWords": {
+        "message": "Слова"
+    },
+    "statCharacters": {
+        "message": "Символы"
+    },
+    "statCharactersNoSpaces": {
+        "message": "Символы (без пробелов)"
+    },
+    "statAverageWordLength": {
+        "message": "Средн. длина слова"
+    },
+    "statLongestWord": {
+        "message": "Самое длинное слово"
+    },
+    "statHyperlinks": {
+        "message": "Гиперссылки"
+    },
+    "statReadingTime": {
+        "message": "Время чтения"
+    },
+    "statSpeakingTime": {
+        "message": "Время речи"
+    },
+    "statSentences": {
+        "message": "Предложения"
+    },
+    "statParagraphs": {
+        "message": "Абзацы"
+    },
+    "statAvgSentenceLength": {
+        "message": "Средн. длина предложения"
+    },
+    "statReadability": {
+        "message": "Читаемость"
+    },
+    "statWordFrequency": {
+        "message": "Частые слова"
+    },
+    "noTextSelected": {
+        "message": "Текст не выделен"
+    },
+    "selectTextHint": {
+        "message": "Выделите текст на странице и нажмите Ctrl+Shift+Q или используйте контекстное меню"
+    },
+    "openSettings": {
+        "message": "Настройки"
+    },
+    "settingsTitle": {
+        "message": "Настройки WordCounter"
+    },
+    "settingsSubtitle": {
+        "message": "Настройте отображаемую статистику"
+    },
+    "activationSettings": {
+        "message": "Настройки активации"
+    },
+    "statisticsSettings": {
+        "message": "Отображаемая статистика"
+    },
+    "featuresSettings": {
+        "message": "Функции"
+    },
+    "enableKeyboardShortcut": {
+        "message": "Включить сочетание клавиш (Ctrl+Shift+Q)"
+    },
+    "shortcutHint": {
+        "message": "Когда отключено, доступно только контекстное меню или клик по иконке"
+    },
+    "enableBadgeCounter": {
+        "message": "Показывать счётчик в иконке при выделении"
+    },
+    "badgeCounterHint": {
+        "message": "Обновляется каждые 0,5с, показывая количество слов"
+    },
+    "badgeDisplayMode": {
+        "message": "Иконка показывает:"
+    },
+    "badgeWords": {
+        "message": "Слова"
+    },
+    "badgeCharacters": {
+        "message": "Символы"
+    },
+    "badgeCharactersNoSpaces": {
+        "message": "Символы (без пробелов)"
+    },
+    "badgeDisplayModeHint": {
+        "message": "Выберите статистику для отображения в иконке"
+    },
+    "themeMode": {
+        "message": "Тема:"
+    },
+    "themeAuto": {
+        "message": "Авто (Система)"
+    },
+    "themeLight": {
+        "message": "Светлая"
+    },
+    "themeDark": {
+        "message": "Тёмная"
+    },
+    "themeModeHint": {
+        "message": "Выберите цветовую схему для расширения"
+    },
+    "enableLiveTooltip": {
+        "message": "Подсказка в реальном времени над выделением"
+    },
+    "liveTooltipHint": {
+        "message": "Показывает количество слов рядом с выделенным текстом в реальном времени"
+    },
+    "enableTextFieldCounter": {
+        "message": "Счётчик символов в текстовых полях"
+    },
+    "textFieldCounterHint": {
+        "message": "Показывает количество символов под активными текстовыми полями"
+    },
+    "copyStats": {
+        "message": "📋 Копировать"
+    },
+    "statsCopied": {
+        "message": "✓ Скопировано!"
+    },
+    "settingsSaved": {
+        "message": "✓ Сохранено!"
+    },
+    "settingsError": {
+        "message": "✗ Ошибка сохранения"
+    }
+}

@@ -1,0 +1,143 @@
+{
+    "extensionName": {
+        "message": "WordCounter"
+    },
+    "extensionDescription": {
+        "message": "Analiza zaznaczonego tekstu ze statystykami: liczba słów, czas czytania, czytelność i więcej."
+    },
+    "contextMenuTitle": {
+        "message": "Analizuj statystyki tekstu"
+    },
+    "commandDescription": {
+        "message": "Analizuj zaznaczony tekst"
+    },
+    "statWords": {
+        "message": "Słowa"
+    },
+    "statCharacters": {
+        "message": "Znaki"
+    },
+    "statCharactersNoSpaces": {
+        "message": "Znaki (bez spacji)"
+    },
+    "statAverageWordLength": {
+        "message": "Średnia dł. słowa"
+    },
+    "statLongestWord": {
+        "message": "Najdłuższe słowo"
+    },
+    "statHyperlinks": {
+        "message": "Hiperłącza"
+    },
+    "statReadingTime": {
+        "message": "Czas czytania"
+    },
+    "statSpeakingTime": {
+        "message": "Czas mówienia"
+    },
+    "statSentences": {
+        "message": "Zdania"
+    },
+    "statParagraphs": {
+        "message": "Akapity"
+    },
+    "statAvgSentenceLength": {
+        "message": "Średnia dł. zdania"
+    },
+    "statReadability": {
+        "message": "Czytelność"
+    },
+    "statWordFrequency": {
+        "message": "Najczęstsze słowa"
+    },
+    "noTextSelected": {
+        "message": "Nie zaznaczono tekstu"
+    },
+    "selectTextHint": {
+        "message": "Zaznacz tekst na stronie i użyj Ctrl+Shift+Q lub menu kontekstowego"
+    },
+    "openSettings": {
+        "message": "Ustawienia"
+    },
+    "settingsTitle": {
+        "message": "Ustawienia WordCounter"
+    },
+    "settingsSubtitle": {
+        "message": "Dostosuj statystyki do wyświetlenia"
+    },
+    "activationSettings": {
+        "message": "Ustawienia aktywacji"
+    },
+    "statisticsSettings": {
+        "message": "Statystyki do wyświetlenia"
+    },
+    "featuresSettings": {
+        "message": "Funkcje"
+    },
+    "enableKeyboardShortcut": {
+        "message": "Włącz skrót klawiszowy (Ctrl+Shift+Q)"
+    },
+    "shortcutHint": {
+        "message": "Po wyłączeniu możesz użyć tylko menu kontekstowego lub kliknięcia ikony"
+    },
+    "enableBadgeCounter": {
+        "message": "Pokaż licznik w ikonie podczas zaznaczania"
+    },
+    "badgeCounterHint": {
+        "message": "Aktualizuje się co 0.5s pokazując liczbę słów zaznaczonego tekstu"
+    },
+    "badgeDisplayMode": {
+        "message": "Ikona pokazuje:"
+    },
+    "badgeWords": {
+        "message": "Słowa"
+    },
+    "badgeCharacters": {
+        "message": "Znaki"
+    },
+    "badgeCharactersNoSpaces": {
+        "message": "Znaki (bez spacji)"
+    },
+    "badgeDisplayModeHint": {
+        "message": "Wybierz statystykę do wyświetlania w ikonie"
+    },
+    "themeMode": {
+        "message": "Motyw:"
+    },
+    "themeAuto": {
+        "message": "Auto (System)"
+    },
+    "themeLight": {
+        "message": "Jasny"
+    },
+    "themeDark": {
+        "message": "Ciemny"
+    },
+    "themeModeHint": {
+        "message": "Wybierz schemat kolorów dla rozszerzenia"
+    },
+    "enableLiveTooltip": {
+        "message": "Podgląd na żywo obok zaznaczenia"
+    },
+    "liveTooltipHint": {
+        "message": "Pokazuje liczbę słów obok zaznaczonego tekstu w czasie rzeczywistym"
+    },
+    "enableTextFieldCounter": {
+        "message": "Licznik znaków w polach tekstowych"
+    },
+    "textFieldCounterHint": {
+        "message": "Pokazuje liczbę znaków pod aktywnymi polami tekstowymi"
+    },
+    "copyStats": {
+        "message": "📋 Kopiuj statystyki"
+    },
+    "statsCopied": {
+        "message": "✓ Skopiowano!"
+    },
+    "settingsSaved": {
+        "message": "✓ Zapisano!"
+    },
+    "settingsError": {
+        "message": "✗ Błąd zapisu"
+    }
+}

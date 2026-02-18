@@ -1,0 +1,203 @@
+/* Overlay Wrapper */
+.wordcounter-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2147483647;
+    /* Max z-index */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+    /* Let clicks pass through backdrop logic */
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.wordcounter-overlay.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Backdrop */
+.wordcounter-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+}
+
+/* Content Container */
+.wordcounter-content {
+    position: relative;
+    background: var(--wc-bg, #ffffff);
+    color: var(--wc-text, #1a1a1a);
+    width: 400px;
+    max-width: 90vw;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    padding: 24px;
+    transform: scale(0.95);
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 1px solid var(--wc-border, rgba(0, 0, 0, 0.1));
+}
+
+.wordcounter-overlay.visible .wordcounter-content {
+    transform: scale(1);
+}
+
+/* Theme Variables */
+/* Light Mode (Default) */
+.wordcounter-overlay {
+    --wc-bg: #ffffff;
+    --wc-text: #1a1a1a;
+    --wc-text-sec: #666;
+    --wc-border: #e0e0e0;
+    --wc-bg-sec: #f8f9fa;
+    --wc-accent: #667eea;
+}
+
+/* Dark Mode */
+.wordcounter-overlay[data-theme="dark"] {
+    --wc-bg: #2a2a2a;
+    --wc-text: #ffffff;
+    --wc-text-sec: #aaa;
+    --wc-border: #404040;
+    --wc-bg-sec: #333333;
+    --wc-accent: #8b9aff;
+}
+
+/* Header */
+.wordcounter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--wc-border);
+}
+
+.wordcounter-title {
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wordcounter-icon {
+    font-size: 20px;
+}
+
+.wordcounter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.wordcounter-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--wc-text-sec);
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 4px;
+    transition: color 0.2s;
+}
+
+.wordcounter-close:hover {
+    color: var(--wc-text);
+}
+
+.wordcounter-copy-btn {
+    background: var(--wc-bg-sec);
+    border: 1px solid var(--wc-border);
+    color: var(--wc-text);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.wordcounter-copy-btn:hover {
+    background: var(--wc-border);
+}
+
+.wordcounter-copy-btn.copied {
+    background: #10b981;
+    color: white;
+    border-color: #10b981;
+}
+
+/* Grid */
+.wordcounter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.wordcounter-stat {
+    background: var(--wc-bg-sec);
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wordcounter-stat.full-width {
+    grid-column: span 2;
+}
+
+.wordcounter-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--wc-text-sec);
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.wordcounter-value {
+    font-size: 16px;
+    font-weight: 700;
+    word-break: break-all;
+    line-height: 1.3;
+}
+
+/* Live Tooltip */
+.wordcounter-live-tooltip {
+    position: absolute;
+    background: #2a2a2a;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    pointer-events: none;
+    z-index: 2147483646;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    display: none;
+    white-space: nowrap;
+}
+
+/* Text Field Counter */
+.wordcounter-field-counter {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    pointer-events: none;
+    /* Allow clicking through to elements below if they overlap */
+    z-index: 2147483646;
+    display: none;
+}

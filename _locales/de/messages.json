@@ -1,0 +1,143 @@
+{
+    "extensionName": {
+        "message": "WordCounter"
+    },
+    "extensionDescription": {
+        "message": "Markierten Text mit umfassenden Statistiken analysieren: Wortanzahl, Lesezeit, Lesbarkeit und mehr."
+    },
+    "contextMenuTitle": {
+        "message": "Textstatistiken analysieren"
+    },
+    "commandDescription": {
+        "message": "Markierten Text analysieren"
+    },
+    "statWords": {
+        "message": "Wörter"
+    },
+    "statCharacters": {
+        "message": "Zeichen"
+    },
+    "statCharactersNoSpaces": {
+        "message": "Zeichen (ohne Leerzeichen)"
+    },
+    "statAverageWordLength": {
+        "message": "Ø Wortlänge"
+    },
+    "statLongestWord": {
+        "message": "Längstes Wort"
+    },
+    "statHyperlinks": {
+        "message": "Hyperlinks"
+    },
+    "statReadingTime": {
+        "message": "Lesezeit"
+    },
+    "statSpeakingTime": {
+        "message": "Sprechzeit"
+    },
+    "statSentences": {
+        "message": "Sätze"
+    },
+    "statParagraphs": {
+        "message": "Absätze"
+    },
+    "statAvgSentenceLength": {
+        "message": "Ø Satzlänge"
+    },
+    "statReadability": {
+        "message": "Lesbarkeit"
+    },
+    "statWordFrequency": {
+        "message": "Häufigste Wörter"
+    },
+    "noTextSelected": {
+        "message": "Kein Text ausgewählt"
+    },
+    "selectTextHint": {
+        "message": "Text auf einer Seite markieren und Strg+Umschalt+Q oder Rechtsklick verwenden"
+    },
+    "openSettings": {
+        "message": "Einstellungen"
+    },
+    "settingsTitle": {
+        "message": "WordCounter Einstellungen"
+    },
+    "settingsSubtitle": {
+        "message": "Anzuzeigende Statistiken anpassen"
+    },
+    "activationSettings": {
+        "message": "Aktivierungseinstellungen"
+    },
+    "statisticsSettings": {
+        "message": "Anzuzeigende Statistiken"
+    },
+    "featuresSettings": {
+        "message": "Funktionen"
+    },
+    "enableKeyboardShortcut": {
+        "message": "Tastenkombination aktivieren (Strg+Umschalt+Q)"
+    },
+    "shortcutHint": {
+        "message": "Wenn deaktiviert, nur Kontextmenü oder Symbolklick verfügbar"
+    },
+    "enableBadgeCounter": {
+        "message": "Wortzähler im Badge beim Markieren anzeigen"
+    },
+    "badgeCounterHint": {
+        "message": "Aktualisiert alle 0,5s die Anzahl der Wörter"
+    },
+    "badgeDisplayMode": {
+        "message": "Badge zeigt:"
+    },
+    "badgeWords": {
+        "message": "Wörter"
+    },
+    "badgeCharacters": {
+        "message": "Zeichen"
+    },
+    "badgeCharactersNoSpaces": {
+        "message": "Zeichen (ohne Leerzeichen)"
+    },
+    "badgeDisplayModeHint": {
+        "message": "Wähle die Statistik für das Badge"
+    },
+    "themeMode": {
+        "message": "Design:"
+    },
+    "themeAuto": {
+        "message": "Auto (System)"
+    },
+    "themeLight": {
+        "message": "Hell"
+    },
+    "themeDark": {
+        "message": "Dunkel"
+    },
+    "themeModeHint": {
+        "message": "Farbschema für die Erweiterung wählen"
+    },
+    "enableLiveTooltip": {
+        "message": "Live-Tooltip über der Auswahl"
+    },
+    "liveTooltipHint": {
+        "message": "Zeigt Wortzahl beim Markieren in Echtzeit an"
+    },
+    "enableTextFieldCounter": {
+        "message": "Zeichenzähler in Textfeldern"
+    },
+    "textFieldCounterHint": {
+        "message": "Zeigt Zeichenanzahl unter aktiven Textfeldern an"
+    },
+    "copyStats": {
+        "message": "📋 Kopieren"
+    },
+    "statsCopied": {
+        "message": "✓ Kopiert!"
+    },
+    "settingsSaved": {
+        "message": "✓ Gespeichert!"
+    },
+    "settingsError": {
+        "message": "✗ Fehler beim Speichern"
+    }
+}

@@ -1,0 +1,143 @@
+{
+    "extensionName": {
+        "message": "WordCounter"
+    },
+    "extensionDescription": {
+        "message": "Analiza el texto seleccionado con estadísticas completas: conteo de palabras, tiempo de lectura, legibilidad y más."
+    },
+    "contextMenuTitle": {
+        "message": "Analizar estadísticas del texto"
+    },
+    "commandDescription": {
+        "message": "Analizar texto seleccionado"
+    },
+    "statWords": {
+        "message": "Palabras"
+    },
+    "statCharacters": {
+        "message": "Caracteres"
+    },
+    "statCharactersNoSpaces": {
+        "message": "Caracteres (sin espacios)"
+    },
+    "statAverageWordLength": {
+        "message": "Long. media de palabra"
+    },
+    "statLongestWord": {
+        "message": "Palabra más larga"
+    },
+    "statHyperlinks": {
+        "message": "Hipervínculos"
+    },
+    "statReadingTime": {
+        "message": "Tiempo de lectura"
+    },
+    "statSpeakingTime": {
+        "message": "Tiempo de habla"
+    },
+    "statSentences": {
+        "message": "Oraciones"
+    },
+    "statParagraphs": {
+        "message": "Párrafos"
+    },
+    "statAvgSentenceLength": {
+        "message": "Long. media de oración"
+    },
+    "statReadability": {
+        "message": "Legibilidad"
+    },
+    "statWordFrequency": {
+        "message": "Palabras frecuentes"
+    },
+    "noTextSelected": {
+        "message": "No hay texto seleccionado"
+    },
+    "selectTextHint": {
+        "message": "Selecciona texto en una página y usa Ctrl+Shift+Q o el menú contextual"
+    },
+    "openSettings": {
+        "message": "Ajustes"
+    },
+    "settingsTitle": {
+        "message": "Ajustes de WordCounter"
+    },
+    "settingsSubtitle": {
+        "message": "Personaliza qué estadísticas mostrar"
+    },
+    "activationSettings": {
+        "message": "Ajustes de activación"
+    },
+    "statisticsSettings": {
+        "message": "Estadísticas a mostrar"
+    },
+    "featuresSettings": {
+        "message": "Funciones"
+    },
+    "enableKeyboardShortcut": {
+        "message": "Habilitar atajo de teclado (Ctrl+Shift+Q)"
+    },
+    "shortcutHint": {
+        "message": "Cuando está desactivado, solo puedes usar el menú contextual o el icono"
+    },
+    "enableBadgeCounter": {
+        "message": "Mostrar contador en el icono al seleccionar"
+    },
+    "badgeCounterHint": {
+        "message": "Se actualiza cada 0.5s mostrando el conteo de palabras"
+    },
+    "badgeDisplayMode": {
+        "message": "El icono muestra:"
+    },
+    "badgeWords": {
+        "message": "Palabras"
+    },
+    "badgeCharacters": {
+        "message": "Caracteres"
+    },
+    "badgeCharactersNoSpaces": {
+        "message": "Caracteres (sin espacios)"
+    },
+    "badgeDisplayModeHint": {
+        "message": "Elige qué estadística mostrar en el icono"
+    },
+    "themeMode": {
+        "message": "Tema:"
+    },
+    "themeAuto": {
+        "message": "Auto (Sistema)"
+    },
+    "themeLight": {
+        "message": "Claro"
+    },
+    "themeDark": {
+        "message": "Oscuro"
+    },
+    "themeModeHint": {
+        "message": "Elige el esquema de colores para la extensión"
+    },
+    "enableLiveTooltip": {
+        "message": "Tooltip en vivo sobre la selección"
+    },
+    "liveTooltipHint": {
+        "message": "Muestra el conteo de palabras junto al texto seleccionado en tiempo real"
+    },
+    "enableTextFieldCounter": {
+        "message": "Contador de caracteres en campos de texto"
+    },
+    "textFieldCounterHint": {
+        "message": "Muestra el conteo de caracteres bajo los campos de texto activos"
+    },
+    "copyStats": {
+        "message": "📋 Copiar"
+    },
+    "statsCopied": {
+        "message": "✓ ¡Copiado!"
+    },
+    "settingsSaved": {
+        "message": "✓ ¡Guardado!"
+    },
+    "settingsError": {
+        "message": "✗ Error al guardar"
+    }
+}
